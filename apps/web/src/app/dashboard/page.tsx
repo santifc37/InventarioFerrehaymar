@@ -477,6 +477,7 @@ export default async function DashboardPage() {
                   <p className="indicador-descripcion">{indicador.descripcion}</p>
                 </article>
               ))}
+              
             </div>
           </section>
 
@@ -683,6 +684,22 @@ export default async function DashboardPage() {
                 </span>
                 <span className="acceso-flecha">→</span>
               </a>
+
+
+                <a
+                  className="tarjeta-acceso"
+                  href="https://ferre-movil.vercel.app/dashboard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span className="acceso-icono acceso-verde">↗</span>
+                  <span>
+                    <strong>Abrir FerreMovil</strong>
+                    <small>Acceder al sistema de ventas móvil</small>
+                  </span>
+                  <span className="acceso-flecha">→</span>
+                </a>
+
             </div>
           </section>
 
