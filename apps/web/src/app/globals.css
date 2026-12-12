@@ -5107,3 +5107,112 @@ body {
     width: 100%;
   }
 }
+
+
+/* ==========================================
+   LOGIN FERREHAYMAR
+   ========================================== */
+
+.contenedor-login {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+}
+
+.formulario-login {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+}
+
+.formulario-login h1 {
+  margin: 0 0 28px;
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.formulario-login label {
+  display: block;
+  margin-bottom: 9px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.formulario-login input {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 15px;
+  color: #0f172a;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.formulario-login input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.formulario-login button {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 24px;
+  padding: 12px 18px;
+  color: #ffffff;
+  background: #1d4ed8;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.formulario-login button:hover:not(:disabled) {
+  background: #1e40af;
+  transform: translateY(-1px);
+}
+
+.formulario-login button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.formulario-login .error-formulario {
+  margin: 12px 0 0;
+  padding: 11px 13px;
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  .contenedor-login {
+    padding: 16px;
+  }
+
+  .formulario-login {
+    padding: 30px 22px;
+    border-radius: 16px;
+  }
+
+  .formulario-login h1 {
+    font-size: 25px;
+  }
+}
